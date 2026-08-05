@@ -1,0 +1,3 @@
+echo "minikube-linux-amd64" >> .gitignore
+echo "springboot-app/target/" >> .gitignore
+echo "**/target/" >> .gitignore
