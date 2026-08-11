@@ -1,4 +1,3 @@
-```yaml
 name: Spring Boot Docker CI/CD
 
 on:
@@ -67,5 +66,5 @@ jobs:
         run: |
           docker push paulina097/springboot-app:${{ github.sha }}
           docker push paulina097/springboot-app:latest
-```
+          
 
